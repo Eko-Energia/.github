@@ -27,7 +27,7 @@ AGH Eko-Energia Student Research Group was founded in 2007 at AGH University of 
 ├─📂 src/
 │ ├─📂 main/
 │ └─📂 test/
-├── hardware/  (if applicable)
+├──📂 hardware/  (if applicable)
 └── .github  (optional)
 ```
 
