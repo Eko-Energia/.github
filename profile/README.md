@@ -56,7 +56,7 @@ Steps to build, install, or run locally.
 ## 🛠 Git Workflow
 
 ### Default branch: main
-### Use branches - if you dont work alone !!!
+### Use branches !!!
 
 feature/<name> for new features
 
